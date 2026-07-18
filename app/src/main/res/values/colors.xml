@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 渊 (深水) -->
+    <color name="deep_blue">#FF0D1B2A</color>
+    <!-- 烛 (火焰/金) -->
+    <color name="gold">#FFD4A853</color>
+    <!-- 背景 -->
+    <color name="background">#FF141E2D</color>
+    <!-- 卡片/表面 -->
+    <color name="surface">#FF1B2D44</color>
+    <!-- 文字 -->
+    <color name="text_primary">#FFECE8DC</color>
+    <color name="text_secondary">#FF8899AA</color>
+    <!-- 底部导航 -->
+    <color name="bottom_nav_text">@color/text_secondary</color>
+    <color name="bottom_nav_icon">@color/text_secondary</color>
+</resources>

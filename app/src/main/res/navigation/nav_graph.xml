@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_moment">
+
+    <fragment
+        android:id="@+id/nav_moment"
+        android:name="com.candle.bridge.ui.fragment.EntryListFragment"
+        android:label="动态"
+        tools:layout="@layout/fragment_entry_list">
+        <argument
+            android:name="type"
+            android:defaultValue="moment" />
+        <action
+            android:id="@+id/action_entryList_to_entryEdit"
+            app:destination="@id/entry_edit" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_note"
+        android:name="com.candle.bridge.ui.fragment.EntryListFragment"
+        android:label="札记"
+        tools:layout="@layout/fragment_entry_list">
+        <argument
+            android:name="type"
+            android:defaultValue="note" />
+        <action
+            android:id="@+id/action_entryList_to_entryEdit"
+            app:destination="@id/entry_edit" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_letter"
+        android:name="com.candle.bridge.ui.fragment.EntryListFragment"
+        android:label="未寄信"
+        tools:layout="@layout/fragment_entry_list">
+        <argument
+            android:name="type"
+            android:defaultValue="letter" />
+        <action
+            android:id="@+id/action_entryList_to_entryEdit"
+            app:destination="@id/entry_edit" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_project"
+        android:name="com.candle.bridge.ui.fragment.EntryListFragment"
+        android:label="项目日志"
+        tools:layout="@layout/fragment_entry_list">
+        <argument
+            android:name="type"
+            android:defaultValue="project_log" />
+        <action
+            android:id="@+id/action_entryList_to_entryEdit"
+            app:destination="@id/entry_edit" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/entry_edit"
+        android:name="com.candle.bridge.ui.fragment.EntryEditFragment"
+        android:label="编辑"
+        tools:layout="@layout/fragment_entry_edit">
+        <argument
+            android:name="entryId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+        <argument
+            android:name="type"
+            app:argType="string"
+            android:defaultValue="moment" />
+    </fragment>
+
+</navigation>

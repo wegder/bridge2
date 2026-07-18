@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">渊与烛</string>
+    <string name="tab_moment">动态</string>
+    <string name="tab_note">札记</string>
+    <string name="tab_letter">未寄信</string>
+    <string name="tab_project">项目日志</string>
+</resources>

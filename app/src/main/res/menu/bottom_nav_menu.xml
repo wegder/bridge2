@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_moment"
+        android:icon="@drawable/ic_moment"
+        android:title="@string/tab_moment" />
+    <item
+        android:id="@+id/nav_note"
+        android:icon="@drawable/ic_note"
+        android:title="@string/tab_note" />
+    <item
+        android:id="@+id/nav_letter"
+        android:icon="@drawable/ic_letter"
+        android:title="@string/tab_letter" />
+    <item
+        android:id="@+id/nav_project"
+        android:icon="@drawable/ic_project"
+        android:title="@string/tab_project" />
+</menu>
